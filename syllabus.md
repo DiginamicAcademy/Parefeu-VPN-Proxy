@@ -1,20 +1,19 @@
-# Syllabus — Pare-feu, proxy et VPN
+# Syllabus : Pare-feu, proxy et VPN
 
 ## 1. Fiche signalétique
 
 | Élément | Contenu |
 |---|---|
 | Intitulé du module | Pare-feu, proxy et VPN |
-| Titres et blocs visés | **TSSR (RNCP42463)** — bloc BC02 « Exploiter les éléments de l'infrastructure »<br>**AIS (RNCP37680)** — bloc BC01 « Administrer et sécuriser les infrastructures » |
+| Titres et blocs visés | **TSSR (RNCP42463)**, bloc RNCP42463BC02 "Exploiter les éléments de l'infrastructure"<br>**AIS (RNCP37680)**, bloc RNCP37680BC01 "Administrer et sécuriser les infrastructures" |
 | Durée | 1 jour, soit 7 heures |
-| Version du cours | v1.0.1 |
 
 ## 2. Public visé
 
 Ce module s'adresse aux apprenants qui préparent le titre professionnel de
-Technicien Supérieur Systèmes et Réseaux (TSSR, RNCP42463) et le titre
-d'Administrateur d'Infrastructures Sécurisées (AIS, RNCP37680), dans le cadre
-des blocs déclarés : BC02 pour le TSSR et BC01 pour l'AIS.
+Technicien Supérieur Systèmes et Réseaux (TSSR, RNCP42463), bloc
+RNCP42463BC02, et le titre d'Administrateur d'Infrastructures Sécurisées (AIS,
+RNCP37680), bloc RNCP37680BC01.
 
 ## 3. Prérequis
 
@@ -44,12 +43,14 @@ Ce module suppose acquises les notions suivantes :
 
 ### Contribution au bloc
 
-Le module travaille les compétences suivantes, portées par `RNCP.yaml` :
+Le module travaille les compétences suivantes, pour les blocs visés :
 
-- **TSSR (RNCP42463), bloc BC02 « Exploiter les éléments de l'infrastructure »** : « Exploiter un réseau IP ».
-- **AIS (RNCP37680), bloc BC01 « Administrer et sécuriser les infrastructures »** : « Appliquer les bonnes pratiques dans l'administration des infrastructures » ; « Administrer et sécuriser les infrastructures réseaux ».
+- **TSSR (RNCP42463), bloc RNCP42463BC02 "Exploiter les éléments de l'infrastructure"** : "Exploiter un réseau IP".
+- **AIS (RNCP37680), bloc RNCP37680BC01 "Administrer et sécuriser les infrastructures"** : "Appliquer les bonnes pratiques dans l'administration des infrastructures" ; "Administrer et sécuriser les infrastructures réseaux".
 
 ## 5. Programme
+
+La journée se déroule en six séquences, pour un total de 7 heures.
 
 | # | Séquence | Durée | Contenu |
 |---|---|---|---|
@@ -75,7 +76,7 @@ Mermaid, exemples et exercices corrigés.
 
 ## 8. Modalités d'évaluation
 
-L'évaluation est formative : questions « Vérifier ses acquis » et exercices
+L'évaluation est formative : questions "Vérifier ses acquis" et exercices
 corrigés à la fin des chapitres.
 
 ## 9. Accessibilité
@@ -85,11 +86,12 @@ sont des diagrammes Mermaid, également explicités dans le texte des chapitres.
 
 ## 10. Ressources
 
-- Support de cours : <https://github.com/DiginamicAcademy/Parefeu-VPN-Proxy>
-  (version v1.0.1)
-- Chapitres 01 à 06, avec exercices et corrections intégrés
-- Référentiels : fiches France Compétences RNCP42463 et RNCP37680
+- Support de cours : [DiginamicAcademy/Parefeu-VPN-Proxy](https://github.com/DiginamicAcademy/Parefeu-VPN-Proxy), version v1.0.2
+- Chapitres : [01 Le pare-feu](01-Le-pare-feu.md), [02 Matrices de flux et règles de filtrage](02-Matrices-de-flux-et-regles.md), [03 Le NAT](03-NAT.md), [04 Inspection, IDS et IPS](04-Inspection-IDS-IPS.md), [05 Le proxy](05-Proxy.md), [06 Le VPN](06-VPN.md)
+- Référentiels : [fiche RNCP42463](https://www.francecompetences.fr/recherche/rncp/42463/) et [fiche RNCP37680](https://www.francecompetences.fr/recherche/rncp/37680/)
 
 ## 11. Mise à jour
 
-Documents générés le 3 décembre 2026 à partir de la version v1.0.1 du cours.
+- Dernière mise à jour du syllabus : 4 décembre 2026.
+- Version du cours : v1.0.2.
+- Référentiel RNCP consulté le 4 décembre 2026 : [RNCP42463](https://www.francecompetences.fr/recherche/rncp/42463/) et [RNCP37680](https://www.francecompetences.fr/recherche/rncp/37680/).
